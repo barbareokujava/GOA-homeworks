@@ -2,10 +2,10 @@
 
 number=int(input("შეიყვანეთ რიცხვი:"))
 
-if number>0:
+if number>=0:
     print("ricxvi dadebitia")
 
-else:
+elif number<0:
     print("ricxvi ar aris dadebiti")
 
 
